@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="bootstrap.css">
+</head>
+<body class="bg-light py-5">
+    <form class="container py-3 bg-white border rounded shadow-sm" style="max-width: 500px;">
+        
+        <h2 class="mb-4 fs-3 fw-bold">Registration Form</h2>
+        <div class="mb-3">
+            <label for="regName" class="form-label">Name</label>
+            <input type="text" class="form-control" id="regName">
+        </div>
+        <div class="mb-3">
+            <label for="regCountry" class="form-label">Country</label>
+            <select class="form-select" id="regCountry">
+                <option selected>India</option>
+                <option>United States</option>
+                <option>United Kingdom</option>
+                <option>Australia</option>
+            </select>
+        </div>
+        <div class="mb-3">
+            <label for="regMessage" class="form-label">Message</label>
+            <textarea class="form-control" id="regMessage" rows="3" placeholder="Hi there!"></textarea>
+        </div>
+        <div class="mb-3 d-flex gap-4">
+            <div class="form-check">
+                <input type="checkbox" class="form-check-input" id="m" checked>
+                <label class="form-check-label" for="m">Music</label>
+            </div>
+            
+            <div class="form-check">
+                <input type="checkbox" class="form-check-input" id="s">
+                <label class="form-check-label" for="s">Sports</label>
+            </div>
+            <div class="form-check form-switch">
+                <input type="checkbox" class="form-check-input" role="switch" id="n" checked>
+                <label class="form-check-label" for="n">Notify me</label>
+            </div>
+        </div>
+        <button type="submit" class="btn btn-primary px-4 py-2 mt-2">Submit</button>
+
+    </form>
+
+</body>
+</html>
